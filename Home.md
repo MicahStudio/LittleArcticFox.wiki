@@ -7,7 +7,7 @@ Welcome to the LittleArcticFox wiki!
 1. 注意，在方法上需要标注[HttpPost],[HttpGet]等请求方式，参数若使用对象则需要在形参类型前加[FormBody]标识。
 
 
-~~~
+~~~csharp
 /// <summary>
 /// 
 /// </summary>
