@@ -1,4 +1,4 @@
-~~~
+~~~csharp
 public static IWebHost BuildWebHost(string[] args) =>
     WebHost.CreateDefaultBuilder(args)
         .UseStartup<Startup>()
@@ -6,7 +6,7 @@ public static IWebHost BuildWebHost(string[] args) =>
         .Build();
 ~~~
 
-~~~
+~~~csharp
 public void ConfigureServices(IServiceCollection services)
 {
     services.RegisterLittleArcticFox(option =>
